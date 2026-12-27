@@ -2,7 +2,16 @@
 <html lang="pt-BR">
 <head>
   <link rel="icon" type="image/png" href="icone.jpg">
-<link rel="apple-touch-icon" href="icone.jpg">
+<link rel="apple-touch-icon" href="icone.jpg">const CACHE_NAME = 'jr-orcamento-v1';
+const ASSETS = ['./', './index.html', './icone.png', './manifest.json'];
+
+self.addEventListener('install', (e) => {
+  e.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)));
+});
+
+self.addEventListener('fetch', (e) => {
+  e.respondWith(caches.match(e.request).then((res) => res || fetch(e.request)));
+});
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <meta name="mobile-web-app-capable" content="yes">
