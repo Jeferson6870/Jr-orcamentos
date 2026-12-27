@@ -3,7 +3,7 @@
 <head>
   <link rel="icon" type="image/png" href="icone.jpg">
 <link rel="apple-touch-icon" href="icone.jpg">const CACHE_NAME = 'jr-orcamento-v1';
-const ASSETS = ['./', './index.html', './icone.png', './manifest.json'];
+const ASSETS = ['./', './index.html', './icone.jog', './manifest.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)));
