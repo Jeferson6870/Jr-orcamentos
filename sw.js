@@ -1,5 +1,5 @@
 const CACHE_NAME = 'jr-orcamento-v1';
-const ASSETS = ['./', './index.html', './icone.png', './manifest.json'];
+const ASSETS = ['./', './index.html', './icone.jpg', './manifest.json'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)));
