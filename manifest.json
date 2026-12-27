@@ -1,0 +1,15 @@
+{
+  "name": "JR Orçamento - Serralheria & Mecânica",
+  "short_name": "JR Orçamento",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1a1d20",
+  "theme_color": "#d92b2b",
+  "icons": [
+    {
+      "src": "icone.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
