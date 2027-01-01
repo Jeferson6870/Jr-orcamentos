@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jr-orcamento-v1';
+const CACHE_NAME = 'jr-orcamento-v2';
 const ASSETS = ['./', './index.html', './icone.jpg', './manifest.json'];
 
 self.addEventListener('install', (e) => {
